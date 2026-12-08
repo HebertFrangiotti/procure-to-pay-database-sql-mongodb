@@ -1,0 +1,25 @@
+_id,PaymentID,PaymentDate,Amount,Method,Status
+6afb4acb0e1df8d249d56a25,70001,2026-02-15T00:00:00.000Z,15400,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a26,70002,2026-04-10T00:00:00.000Z,8200.5,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a27,70003,2026-04-20T00:00:00.000Z,45000,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a28,70004,2026-05-10T00:00:00.000Z,12300,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a29,70005,2026-05-25T00:00:00.000Z,3500,Check,Completed
+6afb4acb0e1df8d249d56a2a,70006,2026-06-20T00:00:00.000Z,31000,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a2b,70007,2026-07-10T00:00:00.000Z,18400,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a2c,70008,2026-08-10T00:00:00.000Z,67000,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a2d,70009,2026-08-20T00:00:00.000Z,4200,Credit Card,Completed
+6afb4acb0e1df8d249d56a2e,70010,2026-09-10T00:00:00.000Z,14500,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a2f,70011,2026-09-30T00:00:00.000Z,23000,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a30,70012,2026-10-15T00:00:00.000Z,15000,Bank Transfer,Pending
+6afb4acb0e1df8d249d56a31,70013,2026-10-16T00:00:00.000Z,11200,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a32,70014,2026-10-17T00:00:00.000Z,28900,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a33,70015,2026-10-18T00:00:00.000Z,9600,Check,Completed
+6afb4acb0e1df8d249d56a34,70016,2026-10-19T00:00:00.000Z,38700,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a35,70017,2026-10-20T00:00:00.000Z,7400,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a36,70018,2026-10-21T00:00:00.000Z,22100,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a37,70019,2026-10-22T00:00:00.000Z,51200,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a38,70020,2026-10-23T00:00:00.000Z,16500,Credit Card,Completed
+6afb4acb0e1df8d249d56a39,70021,2026-10-24T00:00:00.000Z,31200,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a3a,70022,2026-10-25T00:00:00.000Z,19500,Bank Transfer,Completed
+6afb4acb0e1df8d249d56a3b,70023,2026-10-26T00:00:00.000Z,43000,Wire Transfer,Completed
+6afb4acb0e1df8d249d56a3c,70024,2026-10-27T00:00:00.000Z,27500,Bank Transfer,Completed

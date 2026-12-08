@@ -1,0 +1,24 @@
+_id,SupplierID,SupplierName,Country,ContactInfo,TaxNumber,PaymentTerms,Status
+6afb4b010e1df8d249d56a7a,501,MedPharma Supplies Ltd.,Germany,contact@medpharma.de,DE999888777,Net 30,Active
+6afb4b010e1df8d249d56a7b,502,BioHealth Elements AG,Switzerland,support@bioheal.ch,CH111222333,Net 60,Active
+6afb4b010e1df8d249d56a7c,503,Global Chemical Solutions,USA,orders@globalchem.com,US444555666,Net 30,Inactive
+6afb4b010e1df8d249d56a7d,504,Nippon Fine Chemicals KK,Japan,info@nipponfine.jp,JP777888999,Net 45,Active
+6afb4b010e1df8d249d56a7e,505,Nordic API Pharma AB,Sweden,sales@nordicapi.se,SE333222111,Net 30,Active
+6afb4b010e1df8d249d56a7f,506,Apex Bio-Tech India Pvt,India,contact@apexbio.in,IN555666777,Net 60,Active
+6afb4b010e1df8d249d56a80,507,Alpha Synthetics Corp,UK,uk.orders@alphasynth.co.uk,GB123456789,Net 30,Active
+6afb4b010e1df8d249d56a81,508,EuroVax Reagents SAS,France,support@eurovax.fr,FR987654321,Net 45,Suspended
+6afb4b010e1df8d249d56a82,509,Singapore Pharma Logistics,Singapore,ops@sgpharmalog.sg,SG456789123,Net 30,Active
+6afb4b010e1df8d249d56a83,510,TransMed Packaging Inc.,Canada,orders@transmedpack.ca,CA741852963,Net 30,Active
+6afb4b010e1df8d249d56a84,511,Vanguard Labware Inc.,USA,sales@vanguardlab.com,US987654321,Net 30,Active
+6afb4b010e1df8d249d56a85,512,Bavarian Reagents GmbH,Germany,orders@bavarian-reagents.de,DE111222333,Net 45,Active
+6afb4b010e1df8d249d56a86,513,Kyoto Biologicals Corp,Japan,support@kyotobio.jp,JP555444333,Net 60,Active
+6afb4b010e1df8d249d56a87,514,Iberia Pharma Packaging,Spain,contacto@iberiapack.es,ES666777888,Net 30,Active
+6afb4b010e1df8d249d56a88,515,Sydney Bio-Tech Supplies,Australia,info@sydneybiotech.au,AU333444555,Net 30,Active
+6afb4b010e1df8d249d56a89,516,Helvetia Chemical AG,Switzerland,contact@helvetiachem.ch,CH999111222,Net 60,Suspended
+6afb4b010e1df8d249d56a8a,517,Nordic Logistics Solutions,Norway,ops@nordiclogistics.no,NO777666555,Net 30,Active
+6afb4b010e1df8d249d56a8b,518,Panama Medical Distribution,Panama,ventas@panamamed.pa,PA123789456,Net 45,Active
+6afb4b010e1df8d249d56a8c,519,Dublin API Therapeutics,Ireland,orders@dublinapi.ie,IE456123789,Net 30,Active
+6afb4b010e1df8d249d56a8d,520,Seoul Advanced Reagents,South Korea,sales@seoulreagents.kr,KR789456123,Net 30,Active
+6afb4c9c0e1df8d249d56a98,521,BioGlobal Innovations Ltd.,Ireland,info@bioglobal.ie,IE987654321,Net 60,Active
+6afb4c9c0e1df8d249d56a99,522,Nordic Pharma Logistics,Sweden,contact@nordicpharma.se,SE556677889,Net 45,Active
+6afb4c9c0e1df8d249d56a9a,523,Apex Medical Supply Corp,USA,support@apexmed.us,US112233445,Net 30,Active

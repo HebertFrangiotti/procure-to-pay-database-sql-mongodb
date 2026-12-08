@@ -1,0 +1,12 @@
+_id,ExceptionID,InvoiceNumber,ExceptionType,Description,ResolutionStatus
+6afb4abc0e1df8d249d56a14,9002,80013,Missing PO,Invoice received for suspended supplier account without a valid active PO reference.,In Review
+6afb4abc0e1df8d249d56a15,9003,80017,Incomplete Supplier Info,Tax ID documentation is missing from the submitted non-PO invoice packet.,Open
+6afb4abc0e1df8d249d56a18,9006,80004,Missing Goods Receipt,Goods receipt note has not been signed off by Quality Assurance department yet.,In Review
+6afb4abc0e1df8d249d56a19,9007,80014,Price Mismatch,Minor currency exchange rate discrepancy found against quarterly baseline.,Open
+6afb4abc0e1df8d249d56a1a,9008,80019,Quantity Mismatch,Slight variance observed in active pharmaceutical ingredient batch weight.,Open
+6afb4abc0e1df8d249d56a1b,9009,80022,Price Mismatch,Contractual discount tier was not applied by supplier in billing.,Open
+6afb4abc0e1df8d249d56a1c,9010,80026,Missing PO,High-value services billed without an accompanying approved purchase order.,In Review
+6afb4abc0e1df8d249d56a1d,9011,80031,Quantity Mismatch,Shipped pallet count differs from the shipping manifest declaration.,Open
+6afb4abc0e1df8d249d56a1f,9013,80038,Incomplete Supplier Info,Supplier compliance certification expired during the billing cycle.,Open
+6afb4abc0e1df8d249d56a20,9014,80039,Missing Goods Receipt,Receiving dock inspection pending for laboratory glassware shipment.,In Review
+6afb4abc0e1df8d249d56a22,9016,80028,Quantity Mismatch,Sample retention quantity discrepancy noted in quality audit.,Open
